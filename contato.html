@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato - DevNota Blog</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>DevNota Blog</h1>
+        <p>Dicas práticas sobre desenvolvimento web, carreira e produtividade</p>
+        <nav aria-label="Menu principal">
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="categorias.html">Categorias & Agenda</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Envie sua Sugestão de Postagem</h2>
+            <p>Tem alguma dúvida sobre código ou quer ver um tutorial específico aqui no blog? Mande sua ideia!</p>
+
+            <form action="#" method="post" class="formulario-blog">
+                <label for="nome">Seu Nome:</label>
+                <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+
+                <label for="email">Seu E-mail:</label>
+                <input type="email" id="email" name="email" placeholder="voce@exemplo.com" required>
+
+                <label for="categoria">Categoria do Assunto:</label>
+                <select id="categoria" name="categoria">
+                    <option value="html-css">HTML5 e CSS3</option>
+                    <option value="git">Git e GitHub</option>
+                    <option value="carreira">Dicas de Carreira</option>
+                    <option value="outro">Outros Assuntos</option>
+                </select>
+
+                <label for="mensagem">Sua Sugestão ou Comentário:</label>
+                <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva aqui o tema que você gostaria de ler..." required></textarea>
+
+                <button type="submit" class="botao">Enviar Sugestão</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026-Blog - Desenvolvido por Carlos Braga</p>
+    </footer>
+
+</body>
+</html>
